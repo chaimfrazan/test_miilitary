@@ -12,7 +12,7 @@ import { SistemModule } from './sistem/sistem.module';
       port: 3306,
       username: 'root',
       password: 'root',
-      database: 'millitary',
+      database: 'unit',
       autoLoadModels: true,
       synchronize: true,
     }),SistemModule

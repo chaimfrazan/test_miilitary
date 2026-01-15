@@ -1,9 +1,10 @@
-import { IntegerDataTypeConstructor } from 'sequelize';
+
 import { Table, Column, Model, DataType } from 'sequelize-typescript';
 
-@Table({ tableName: 'users', timestamps: false })
+@Table({ tableName: 'item', timestamps: false })
 export class Item extends Model {
   @Column({
+    primaryKey: true,
     allowNull: false,
     unique: true,
     type: DataType.STRING,
@@ -21,9 +22,10 @@ export class Item extends Model {
     type: DataType.STRING,
   })
   declare type: string;
+  
   @Column({
     allowNull: false,
-    type: DataType.NUMBER,
+    type: DataType.INTEGER ,
   })
   declare quantity: number;
   @Column({
